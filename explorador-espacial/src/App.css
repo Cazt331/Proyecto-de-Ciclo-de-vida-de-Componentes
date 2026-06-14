@@ -1,0 +1,202 @@
+/* Estilos del Simulador y Bitácora */
+.contenedor-espacial {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contenedor-espacial h1,
+.contenedor-espacial h2 {
+  text-align: center;
+}
+
+.telemetria {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-aterrizar {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 12px 24px;
+  font-size: 18px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    opacity 0.3s;
+}
+
+.btn-aterrizar:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.btn-aterrizar:disabled {
+  background: #555;
+  cursor: not-allowed;
+  transform: none;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 40px 0;
+}
+
+/* Layout de la Bitácora */
+.seccion-bitacora {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .seccion-bitacora {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Formulario */
+.formulario-planeta {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: fit-content;
+  box-shadow: var(--shadow);
+}
+
+.formulario-planeta h3 {
+  margin: 0 0 5px;
+  color: var(--text-h);
+}
+
+.formulario-planeta input[type="text"],
+.formulario-planeta textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--text-h);
+  box-sizing: border-box;
+}
+
+.formulario-planeta textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.custom-file-upload {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  border: 1px dashed var(--accent);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.fila-botones {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-guardar {
+  flex: 2;
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancelar {
+  flex: 1;
+  background: #777;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Grid de Planetas */
+.lista-planetas h3 {
+  margin-top: 0;
+}
+
+.grid-planetas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tarjeta-planeta {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: var(--shadow);
+}
+
+.tarjeta-planeta .desc {
+  margin: 10px 0;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.img-planeta {
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.acciones-tarjeta {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-editar,
+.btn-eliminar {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-editar {
+  background: var(--accent-bg);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.btn-eliminar {
+  background: rgba(255, 0, 0, 0.1);
+  color: #ff4d4d;
+  border: 1px solid rgba(255, 0, 0, 0.3);
+}
